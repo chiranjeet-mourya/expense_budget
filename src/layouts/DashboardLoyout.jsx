@@ -1,5 +1,6 @@
 import React from "react";
 import { Toaster } from "react-hot-toast";
+import Logo from "../assets/logo.png"
 
 const DashboardLoyout = ({ children }) => {
   return (
@@ -28,9 +29,10 @@ const DashboardLoyout = ({ children }) => {
         <header className="bg-white shadow-sm">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
             <div className="flex justify-center items-center md:justify-between">
-              <h1 className="text-3xl font-bold text-expense">
-                Budjet Wow Tracker
-              </h1>
+              <img className="w-[200px]" src={Logo} alt="logo"/>
+              {/* <h1 className="text-2xl font-bold text-expense uppercase">
+                Budget Tracker
+              </h1> */}
               <p className="hidden md:block text-gray-500">
                 Track your expenses with ease
               </p>

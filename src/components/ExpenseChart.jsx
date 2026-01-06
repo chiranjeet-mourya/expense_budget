@@ -6,7 +6,7 @@ import ExpensePieChart from "./ExpensePieChart";
 import ExpenseBarChart from "./ExpenseBarChart";
 
 const ExpenseChart = () => {
-  const { expenses = [] } = useExpenseContext();
+  const { expenses } = useExpenseContext();
 
   const [chartType, setChartType] = useState("pie");
 
@@ -86,7 +86,7 @@ const ExpenseChart = () => {
           {chartType === "pie" ? (
             <ExpensePieChart data={chartData} />
           ) : (
-            <ExpenseBarChart data={monthlyData} />
+            <ExpenseBarChart data={chartData} />
           )}
         </div>
       </div>

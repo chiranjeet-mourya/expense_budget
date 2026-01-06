@@ -116,20 +116,20 @@ const ExpenseList = () => {
                     <div className="fixed inset-0 bg-black bg-opacity-10 flex items-center justify-center z-50">
                         <div className="bg-white rounded-lg shadow-lg w-full max-w-lg p-6 relative">
 
-                            <h3 className="text-xl font-semibold mb-4 text-expense-dark">
+                            <h3 className="text-2xl font-semibold mb-4 text-expense-dark">
                                 Expense Details
                             </h3>
 
                             <div className="space-y-2 text-sm text-gray-700">
-                                <p><strong>Date:</strong> {formateDate(selectedExpense.date)}</p>
-                                <p><strong>Description:</strong> {selectedExpense.description}</p>
-                                <p>
+                                <p className='text-lg'><strong>Date:</strong> {formateDate(selectedExpense.date)}</p>
+                                <p className='text-lg'><strong>Description:</strong> {selectedExpense.description}</p>
+                                <p className='text-lg'>
                                     <strong>Category:</strong>{" "}
                                     <span className={getCategoryTextColor(selectedExpense.category)}>
                                         {selectedExpense.category}
                                     </span>
                                 </p>
-                                <p><strong>Amount:</strong> {formatCurrency(selectedExpense.amount)}</p>
+                                <p className='text-lg'><strong>Amount:</strong> {formatCurrency(selectedExpense.amount)}</p>
                             </div>
 
                             <div className="mt-6 text-right">
